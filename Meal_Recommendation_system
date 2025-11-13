@@ -1,0 +1,24 @@
+is_vegetarian = True
+is_spicy = True
+vegetarian= input("Are you vegitarian?").lower().strip()
+
+if(vegetarian == "yes"):
+    is_vegetarian = True
+elif (vegetarian == "no"):
+    is_vegetarian = False
+else:
+    print("INVALID INPUT")
+    
+spicy= input("Do you like spicy food?")
+
+if(spicy !="yes" or spicy !="no"):
+    print("invalid input")
+    
+if (is_vegetarian and is_spicy):
+    print("Try spicy lentil curry!")
+elif (is_vegetarian and is_spicy ==False):
+    print("How about vegetable lasagna")
+elif (is_vegetarian == False and is_spicy == True):
+    print("Then spicy chicken stirfry for you!")
+elif (is_vegetarian == False and is_spicy == False):
+    print("Classic roast beef might be good")
