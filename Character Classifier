@@ -1,0 +1,40 @@
+allowed = ['a','b','c','d','e','A','B','C','D','E','1','2','3','4','5']
+isvalid = False
+
+while isvalid == False:
+
+    word = input("Please enter your password:)")
+    uppercount = 0
+    lowercount= 0
+    digitcount=0
+    index = 0
+    inside = 0
+    
+    while index < len(word):
+            wordindex=word[index]
+            if wordindex.isupper():
+                uppercount=uppercount + 1            
+            
+            if wordindex.islower():
+                lowercount = lowercount + 1
+    
+       
+            if wordindex.isdigit():
+                digitcount = digitcount + 1
+            
+            if wordindex not in allowed:
+                inside = inside + 1
+            
+            index = index + 1
+    
+    if uppercount == 0:
+        print("Missing Uppercase")
+    if lowercount == 0:
+        print("Missing Lowercase")
+    if digitcount == 0:
+        print("Missing Digit")
+    if inside > 0 :
+        print("Invalid Character")
+    if uppercount > 0 and lowercount > 0 and digitcount > 0 and inside == 0:
+        print("Valid Input")
+        isvalid = True
